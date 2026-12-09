@@ -4,7 +4,7 @@
 <title>Nola Studio - Suomi</title>
 <link>https://nola.ee/fi/</link>
 <description>Nola Studio tuotesyote Meta-mainontaa varten (Suomi)</description>
-<lastBuildDate>Tue, 08 Dec 2026 22:41:45 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 07:15:48 +0000</lastBuildDate>
 <item>
 <g:id>AIKO-SET-BEEZ_30611_fi</g:id>
 <g:title>Aiko-setti beige</g:title>
@@ -542,6 +542,7 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>25.00 EUR</g:price>
+<g:sale_price>22.50 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Kinkekaart</g:product_type>
 <g:item_group_id>KINK-25_2504_fi</g:item_group_id>
@@ -556,6 +557,7 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>50.00 EUR</g:price>
+<g:sale_price>45.00 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Kinkekaart</g:product_type>
 <g:item_group_id>KINK-50_2263_fi</g:item_group_id>
