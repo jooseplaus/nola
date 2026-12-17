@@ -4,7 +4,7 @@
 <title>Nola Studio - Suomi</title>
 <link>https://nola.ee/fi/</link>
 <description>Nola Studio tuotesyote Meta-mainontaa varten (Suomi)</description>
-<lastBuildDate>Thu, 17 Dec 2026 07:51:38 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 14:42:09 +0000</lastBuildDate>
 <item>
 <g:id>AIKO-SET-BEEZ_30611_fi</g:id>
 <g:title>Aiko-setti beige</g:title>
@@ -18,9 +18,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>229.00 EUR</g:price>
-<g:sale_price>171.75 EUR</g:sale_price>
+<g:sale_price>160.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>loungewear / sleepwear &gt; Naised</g:product_type>
+<g:product_type>LÕPUMÜÜK-2026 &gt; loungewear / sleepwear &gt; Naised</g:product_type>
 <g:item_group_id>AIKO-SET-BEEZ_30611_fi</g:item_group_id>
 </item>
 <item>
@@ -35,9 +35,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>229.00 EUR</g:price>
-<g:sale_price>171.75 EUR</g:sale_price>
+<g:sale_price>160.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>loungewear / sleepwear &gt; Naised</g:product_type>
+<g:product_type>LÕPUMÜÜK-2026 &gt; loungewear / sleepwear &gt; Naised</g:product_type>
 <g:item_group_id>AIKO-SET-MST_30634_fi</g:item_group_id>
 </item>
 <item>
@@ -54,25 +54,10 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>259.00 EUR</g:price>
+<g:sale_price>181.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>ALICE-1_38551_fi</g:item_group_id>
-</item>
-<item>
-<g:id>BALACLAVA_41089_fi</g:id>
-<g:title>Nola-pipo</g:title>
-<g:description>Nola-pipo on miellyttävän tilava (ei pidä liikaa päätä vasten), mutta suojaa silti päätä kylmältä. Mukava asuste takkiin tai päällystakkiin. Materiaali: 60% polyesteriä, 25% villaa, 15% elastaania. Pesu 40 asteessa, silitys erittäin alhaisella lämmöllä. Toimitusaika: 7-10 päivää. Suuri osa tuotevalikoimastamme on saatavilla heti, mutta osa valmistetaan tilauksesta. Jos on tärkeää saada tilauksesi tiettyyn päivämäärään mennessä, ilmoitathan siitä meille. Alennusjakson aikana toimitusaika on jopa 14 päivää.</g:description>
-<g:link>https://nola.ee/fi/toode/nola-balaclava/</g:link>
-<g:image_link>https://nola.ee/wp-content/uploads/2026/10/NolaSugis-13.jpg</g:image_link>
-<g:additional_image_link>https://nola.ee/wp-content/uploads/2026/10/NolaSugis-10.jpg</g:additional_image_link>
-<g:additional_image_link>https://nola.ee/wp-content/uploads/2026/10/NolaSugis-01-scaled.jpg</g:additional_image_link>
-<g:additional_image_link>https://nola.ee/wp-content/uploads/2026/10/NolaSugis-17-scaled.jpg</g:additional_image_link>
-<g:availability>in stock</g:availability>
-<g:condition>new</g:condition>
-<g:price>89.00 EUR</g:price>
-<g:brand>Nola</g:brand>
-<g:product_type>AKSESSUAARID &gt; Naised</g:product_type>
-<g:item_group_id>BALACLAVA_41089_fi</g:item_group_id>
 </item>
 <item>
 <g:id>ELIZA-MST_27489_fi</g:id>
@@ -86,8 +71,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>189.00 EUR</g:price>
+<g:sale_price>122.85 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>ELIZA-MST_27489_fi</g:item_group_id>
 </item>
 <item>
@@ -104,8 +90,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>189.00 EUR</g:price>
+<g:sale_price>122.85 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>ELIZA-VLG_27421_fi</g:item_group_id>
 </item>
 <item>
@@ -119,8 +106,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>179.00 EUR</g:price>
+<g:sale_price>116.35 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>GIA-KLEIT-MUST_35709_fi</g:item_group_id>
 </item>
 <item>
@@ -133,8 +121,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>179.00 EUR</g:price>
+<g:sale_price>116.35 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>GIA-KLEIT-PUNANE_39853_fi</g:item_group_id>
 </item>
 <item>
@@ -149,7 +138,7 @@
 <g:condition>new</g:condition>
 <g:price>139.00 EUR</g:price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; Naised</g:product_type>
 <g:item_group_id>HANNA-KLEIT_41296_fi</g:item_group_id>
 </item>
 <item>
@@ -180,8 +169,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>169.00 EUR</g:price>
+<g:sale_price>126.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kimonod / Jakid &gt; Naised</g:product_type>
+<g:product_type>Kimonod / Jakid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>IRIS-HELESIN_32608_fi</g:item_group_id>
 </item>
 <item>
@@ -197,8 +187,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>169.00 EUR</g:price>
+<g:sale_price>126.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kimonod / Jakid &gt; Naised</g:product_type>
+<g:product_type>Kimonod / Jakid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>IRIS-KONJAKPRN_27471_fi</g:item_group_id>
 </item>
 <item>
@@ -214,8 +205,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>169.00 EUR</g:price>
+<g:sale_price>126.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kimonod / Jakid &gt; Naised</g:product_type>
+<g:product_type>Kimonod / Jakid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>IRIS-LIIV_33086_fi</g:item_group_id>
 </item>
 <item>
@@ -247,8 +239,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>159.00 EUR</g:price>
+<g:sale_price>111.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>JAD-PRUUN_39677_fi</g:item_group_id>
 </item>
 <item>
@@ -263,8 +256,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>159.00 EUR</g:price>
+<g:sale_price>111.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>JAD-TER_20588_fi</g:item_group_id>
 </item>
 <item>
@@ -277,8 +271,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>159.00 EUR</g:price>
+<g:sale_price>111.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>JADE-BOR_16338_fi</g:item_group_id>
 </item>
 <item>
@@ -294,22 +289,23 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>159.00 EUR</g:price>
+<g:sale_price>111.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised</g:product_type>
+<g:product_type>Kleidid &gt; Naised &gt; SEASON SALE!</g:product_type>
 <g:item_group_id>JADE-MST_1767_fi</g:item_group_id>
 </item>
 <item>
 <g:id>JADE-ROHELINE_40395_fi</g:id>
-<g:title>Mekko jadenvihreä</g:title>
+<g:title>Mekko Jade khaki</g:title>
 <g:description>Jade on myydyin mekkomme juuri kietaisuleikkauksensa ansiosta, joka sopii monenlaisille vartalotyypeille. Tämä leikkaus toimii todella hyvin, olitpa sitten rinnokkaampi tai hip, haluatko korostaa vyötäröäsi tai et, kaikki sopii, se on mekko, joka istuu kuin hansikas. Jade on valmistettu hyvin laskeutuvasta, vähän ryppyisestä kankaasta ja mekossa on tietysti taskut. Se on keskimääräistä löysempi leikkaus, muista ottaa tämä huomioon kokoa valitessasi. Materiaali: 62% polyesteri, 32% viskoosi, 6% elastaani. Pese nurinpäin käännettynä 40 asteessa. Silitys sallittu. Toimitusaika: 7-10 päivää. Suurin osa tuotteistamme on saatavilla heti, mutta osa valmistetaan tilauksesta. Jos on tärkeää, että saat tilauksesi tiettyyn päivämäärään mennessä, ilmoitathan siitä meille. Alennusjakson aikana toimitusaika on jopa 14 päivää. Koko XS S M L XL Rinnanympärys (ihmiskoko) 82-86 87-92 93-98 99-105 106-120 Lantio (ihmiskoko) 90-94 95-102 103-112 113-120 121-130 Tuotteen kokonaispituus (cm) 115 117 117 119 119</g:description>
-<g:link>https://nola.ee/fi/toode/kleit-jade-roheline/</g:link>
-<g:image_link>https://nola.ee/wp-content/uploads/2023/07/KARS0498_2-1-scaled.jpg</g:image_link>
-<g:additional_image_link>https://nola.ee/wp-content/uploads/2023/07/KARS0520_2-1-scaled.jpg</g:additional_image_link>
+<g:link>https://nola.ee/fi/toode/kleit-jade-khaki/</g:link>
+<g:image_link>https://nola.ee/wp-content/uploads/2026/09/Muted-Olive-Green-Wrap-Dress.png</g:image_link>
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>159.00 EUR</g:price>
+<g:sale_price>111.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised</g:product_type>
+<g:product_type>Kleidid &gt; Naised &gt; SEASON SALE!</g:product_type>
 <g:item_group_id>JADE-ROHELINE_40395_fi</g:item_group_id>
 </item>
 <item>
@@ -322,8 +318,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>159.00 EUR</g:price>
+<g:sale_price>111.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>JADE-TS_1755_fi</g:item_group_id>
 </item>
 <item>
@@ -339,7 +336,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>139.00 EUR</g:price>
-<g:sale_price>104.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; püksid</g:product_type>
 <g:item_group_id>KAY-PKS-MST_26865_fi</g:item_group_id>
@@ -372,8 +368,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>139.00 EUR</g:price>
+<g:sale_price>97.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kimonod / Jakid &gt; Naised</g:product_type>
+<g:product_type>Kimonod / Jakid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>KIM-JAK-MST_2005_fi</g:item_group_id>
 </item>
 <item>
@@ -388,8 +385,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>139.00 EUR</g:price>
+<g:sale_price>97.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kimonod / Jakid &gt; Naised</g:product_type>
+<g:product_type>Kimonod / Jakid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>KIM-JAK-TAUP_30571_fi</g:item_group_id>
 </item>
 <item>
@@ -403,8 +401,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>179.00 EUR</g:price>
+<g:sale_price>134.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>KIM-KL-BOR_16757_fi</g:item_group_id>
 </item>
 <item>
@@ -516,8 +515,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>179.00 EUR</g:price>
+<g:sale_price>125.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised</g:product_type>
+<g:product_type>Kleidid &gt; Naised &gt; SEASON SALE!</g:product_type>
 <g:item_group_id>KIM-KL-VLG_22572_fi</g:item_group_id>
 </item>
 <item>
@@ -561,7 +561,7 @@
 <g:condition>new</g:condition>
 <g:price>349.00 EUR</g:price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; Naised</g:product_type>
 <g:item_group_id>KLEIT-MALIN-VALGE_39937_fi</g:item_group_id>
 </item>
 <item>
@@ -579,7 +579,7 @@
 <g:condition>new</g:condition>
 <g:price>349.00 EUR</g:price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; Naised</g:product_type>
 <g:item_group_id>KLEIT-MALIN_39903_fi</g:item_group_id>
 </item>
 <item>
@@ -596,7 +596,7 @@
 <g:condition>new</g:condition>
 <g:price>229.00 EUR</g:price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; Naised</g:product_type>
 <g:item_group_id>KLEIT-UMA-MUST_40778_fi</g:item_group_id>
 </item>
 <item>
@@ -613,8 +613,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>229.00 EUR</g:price>
+<g:sale_price>160.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>KLEIT-UMA_39889_fi</g:item_group_id>
 </item>
 <item>
@@ -630,7 +631,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>79.00 EUR</g:price>
-<g:sale_price>59.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>LIISA-HALL_31492_fi</g:item_group_id>
@@ -647,7 +647,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>79.00 EUR</g:price>
-<g:sale_price>59.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>LIISA-PUN_35738_fi</g:item_group_id>
@@ -664,7 +663,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>79.00 EUR</g:price>
-<g:sale_price>59.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>LIISA-ROH_34075_fi</g:item_group_id>
@@ -679,7 +677,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>79.00 EUR</g:price>
-<g:sale_price>59.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>LIISA-VLG_33497_fi</g:item_group_id>
@@ -825,7 +822,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>79.00 EUR</g:price>
-<g:sale_price>59.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>LIN-TSARK-MST_17993_fi</g:item_group_id>
@@ -841,7 +837,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>69.00 EUR</g:price>
-<g:sale_price>51.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>LINE-MST_15770_fi</g:item_group_id>
@@ -859,7 +854,7 @@
 <g:price>69.00 EUR</g:price>
 <g:sale_price>51.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
+<g:product_type>LÕPUMÜÜK-2026 &gt; Naised &gt; SEASON SALE!</g:product_type>
 <g:item_group_id>LINE-VLG_15790_fi</g:item_group_id>
 </item>
 <item>
@@ -887,7 +882,7 @@
 <g:condition>new</g:condition>
 <g:price>369.00 EUR</g:price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; Naised</g:product_type>
 <g:item_group_id>MAE-KLEIT-LILLA_39946_fi</g:item_group_id>
 </item>
 <item>
@@ -1139,7 +1134,7 @@
 <g:condition>new</g:condition>
 <g:price>165.00 EUR</g:price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; Naised</g:product_type>
 <g:item_group_id>MOON_39831_fi</g:item_group_id>
 </item>
 <item>
@@ -1203,8 +1198,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>159.00 EUR</g:price>
+<g:sale_price>119.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>NATALI-BORDOO_41707_fi</g:item_group_id>
 </item>
 <item>
@@ -1217,7 +1213,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>79.00 EUR</g:price>
-<g:sale_price>59.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>NET-MST-PV_13523_fi</g:item_group_id>
@@ -1231,7 +1226,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>54.00 EUR</g:price>
-<g:sale_price>40.50 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>NET-TSÄRK_12778_fi</g:item_group_id>
@@ -1280,7 +1274,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>79.00 EUR</g:price>
-<g:sale_price>59.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>T-särgid</g:product_type>
 <g:item_group_id>NOM-MEN-MS_8551_fi</g:item_group_id>
@@ -1297,7 +1290,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>79.00 EUR</g:price>
-<g:sale_price>59.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>T-särgid</g:product_type>
 <g:item_group_id>NOM-MEN-SIN_31707_fi</g:item_group_id>
@@ -1313,7 +1305,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>79.00 EUR</g:price>
-<g:sale_price>59.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>T-särgid</g:product_type>
 <g:item_group_id>NOM-MEN-VLG_8529_fi</g:item_group_id>
@@ -1341,7 +1332,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>69.00 EUR</g:price>
-<g:sale_price>51.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>NOMI-MST_5178_fi</g:item_group_id>
@@ -1356,7 +1346,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>69.00 EUR</g:price>
-<g:sale_price>51.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>NOMI-PUN_5691_fi</g:item_group_id>
@@ -1370,7 +1359,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>59.00 EUR</g:price>
-<g:sale_price>44.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>NOMI-TAUPE_30996_fi</g:item_group_id>
@@ -1385,7 +1373,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>69.00 EUR</g:price>
-<g:sale_price>51.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>NOMI-VLG_5139_fi</g:item_group_id>
@@ -1402,9 +1389,8 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>179.00 EUR</g:price>
-<g:sale_price>134.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Naised &gt; T-särgid/Pluusid &gt; UUS</g:product_type>
+<g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>PLUUS-MALIN-MUST_39940_fi</g:item_group_id>
 </item>
 <item>
@@ -1419,9 +1405,8 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>179.00 EUR</g:price>
-<g:sale_price>134.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Naised &gt; T-särgid/Pluusid &gt; UUS</g:product_type>
+<g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>PLUUS-MALIN-VALGE_39943_fi</g:item_group_id>
 </item>
 <item>
@@ -1436,7 +1421,7 @@
 <g:condition>new</g:condition>
 <g:price>119.00 EUR</g:price>
 <g:brand>Nola</g:brand>
-<g:product_type>Naised &gt; T-särgid/Pluusid &gt; UUS</g:product_type>
+<g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>PLUUS-METTE-MUST_41358_fi</g:item_group_id>
 </item>
 <item>
@@ -1450,7 +1435,7 @@
 <g:condition>new</g:condition>
 <g:price>119.00 EUR</g:price>
 <g:brand>Nola</g:brand>
-<g:product_type>Naised &gt; T-särgid/Pluusid &gt; UUS</g:product_type>
+<g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>PLUUS-METTE-PUNANE_41366_fi</g:item_group_id>
 </item>
 <item>
@@ -1464,7 +1449,7 @@
 <g:condition>new</g:condition>
 <g:price>119.00 EUR</g:price>
 <g:brand>Nola</g:brand>
-<g:product_type>Naised &gt; T-särgid/Pluusid &gt; UUS</g:product_type>
+<g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>PLUUS-METTE-VALGE_41362_fi</g:item_group_id>
 </item>
 <item>
@@ -1481,7 +1466,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>89.00 EUR</g:price>
-<g:sale_price>66.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>RIA-MST_15701_fi</g:item_group_id>
@@ -1500,7 +1484,7 @@
 <g:price>89.00 EUR</g:price>
 <g:sale_price>66.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
+<g:product_type>LÕPUMÜÜK-2026 &gt; Naised &gt; SEASON SALE!</g:product_type>
 <g:item_group_id>RIA-VLG_15717_fi</g:item_group_id>
 </item>
 <item>
@@ -1548,8 +1532,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>169.00 EUR</g:price>
+<g:sale_price>109.85 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kimonod / Jakid &gt; Naised</g:product_type>
+<g:product_type>Kimonod / Jakid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>SAMET-KIM-MST_27500_fi</g:item_group_id>
 </item>
 <item>
@@ -1564,8 +1549,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>169.00 EUR</g:price>
+<g:sale_price>109.85 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kimonod / Jakid &gt; Naised</g:product_type>
+<g:product_type>Kimonod / Jakid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>SAMET-KIM-PUN_27866_fi</g:item_group_id>
 </item>
 <item>
@@ -1579,8 +1565,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>199.00 EUR</g:price>
+<g:sale_price>139.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>loungewear / sleepwear &gt; Naised &gt; Women</g:product_type>
+<g:product_type>LÕPUMÜÜK-2026 &gt; loungewear / sleepwear &gt; Naised</g:product_type>
 <g:item_group_id>SAMET-SET_41718_fi</g:item_group_id>
 </item>
 <item>
@@ -1594,9 +1581,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>139.00 EUR</g:price>
-<g:sale_price>104.25 EUR</g:sale_price>
+<g:sale_price>97.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Naised &gt; püksid &gt; Women</g:product_type>
+<g:product_type>LÕPUMÜÜK-2026 &gt; Naised &gt; püksid</g:product_type>
 <g:item_group_id>SAMETPÜKSID_41312_fi</g:item_group_id>
 </item>
 <item>
@@ -1609,9 +1596,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>79.00 EUR</g:price>
-<g:sale_price>59.25 EUR</g:sale_price>
+<g:sale_price>55.30 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Naised &gt; T-särgid/Pluusid &gt; Women</g:product_type>
+<g:product_type>LÕPUMÜÜK-2026 &gt; Naised &gt; SEASON SALE!</g:product_type>
 <g:item_group_id>SAMETSÄRK_41318_fi</g:item_group_id>
 </item>
 <item>
@@ -1768,7 +1755,7 @@
 <g:price>239.00 EUR</g:price>
 <g:sale_price>179.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>loungewear / sleepwear &gt; Naised &gt; Women</g:product_type>
+<g:product_type>LÕPUMÜÜK-2026 &gt; loungewear / sleepwear &gt; Naised</g:product_type>
 <g:item_group_id>SANNA-SET-HELE-TERRACOTTA-1_40489_fi</g:item_group_id>
 </item>
 <item>
@@ -1784,7 +1771,7 @@
 <g:price>249.00 EUR</g:price>
 <g:sale_price>186.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>loungewear / sleepwear &gt; Naised &gt; Women</g:product_type>
+<g:product_type>LÕPUMÜÜK-2026 &gt; loungewear / sleepwear &gt; Naised</g:product_type>
 <g:item_group_id>SANNA-SET-HELE-TERRACOTTA-PIKASÄRGIGA_40415_fi</g:item_group_id>
 </item>
 <item>
@@ -1800,7 +1787,7 @@
 <g:price>239.00 EUR</g:price>
 <g:sale_price>179.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>loungewear / sleepwear &gt; Naised &gt; Women</g:product_type>
+<g:product_type>LÕPUMÜÜK-2026 &gt; loungewear / sleepwear &gt; Naised</g:product_type>
 <g:item_group_id>SANNA-SET-HELE-TERRACOTTA_40405_fi</g:item_group_id>
 </item>
 <item>
@@ -1870,26 +1857,10 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>179.00 EUR</g:price>
+<g:sale_price>116.35 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>SION-BE_34007_fi</g:item_group_id>
-</item>
-<item>
-<g:id>SION-HELELILLA-1_38207_fi</g:id>
-<g:title>Sion vaaleanvioletti</g:title>
-<g:description>Sion on minimalistinen leikkaus ja suuret lepakkohihat, leveä halkio takana ja nappikiinnitys kauluksen yläosassa. Mekkoa pukiessasi muista vetää hihan päätä hieman ylös käsivarresta, jotta mekko pysyy päällä juuri kuten kuvissa. Huom! Suosittelemme valitsemaan koon lantionympäryksen mukaan! Ja koska kyseessä on melko pitkä mekko, voimme tehdä mekon sinulle sopivan pituiseksi, jos haluat. Kirjoita tätä varten mekon pituus tilauskommenttiin. Tarkin mitta on ottaa takaa, kauluksen keskeltä alaspäin! Materiaali: 95% polyesteri, 5% elastaani. Suosittelemme pesemään mekon villapesuohjelmalla, ei rumpukuivausta. Toimitusaika: 7-10 päivää. Suuri osa tuotevalikoimastamme on saatavilla heti, mutta osa valmistetaan tilauksesta. Jos on tärkeää, että saat tilauksesi tiettyyn päivämäärään mennessä, ilmoitathan siitä meille. Alennusjakson aikana toimitusaika on enintään 14 päivää. Koko XS S M L XL Lantion ympärysmitta (ihmisen mitta) 87-92 92-98 99-106 105-113 114-126 Tuotteen kokonaispituus (cm) 133 135 135 137 137</g:description>
-<g:link>https://nola.ee/fi/toode/sion-helelilla/</g:link>
-<g:image_link>https://nola.ee/wp-content/uploads/2026/04/DSC3588-1.jpg</g:image_link>
-<g:additional_image_link>https://nola.ee/wp-content/uploads/2026/04/DSC3579.jpg</g:additional_image_link>
-<g:additional_image_link>https://nola.ee/wp-content/uploads/2026/04/DSC3588-1.jpg</g:additional_image_link>
-<g:additional_image_link>https://nola.ee/wp-content/uploads/2026/04/DSC3562.jpg</g:additional_image_link>
-<g:additional_image_link>https://nola.ee/wp-content/uploads/2026/04/DSC3600.jpg</g:additional_image_link>
-<g:availability>in stock</g:availability>
-<g:condition>new</g:condition>
-<g:price>189.00 EUR</g:price>
-<g:brand>Nola</g:brand>
-<g:product_type>LÕPUMÜÜK-2026</g:product_type>
-<g:item_group_id>SION-HELELILLA-1_38207_fi</g:item_group_id>
 </item>
 <item>
 <g:id>SION-MUST-1_38214_fi</g:id>
@@ -1923,25 +1894,8 @@
 <g:condition>new</g:condition>
 <g:price>189.00 EUR</g:price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; Naised</g:product_type>
 <g:item_group_id>SION-PRUUN_39709_fi</g:item_group_id>
-</item>
-<item>
-<g:id>SION-ROOSA-1_37985_fi</g:id>
-<g:title>Sion pinkki</g:title>
-<g:description>Sion on minimalistinen leikkaus ja suuret lepakkohihat, leveä halkio takana ja nappikiinnitys kauluksen yläosassa. Mekkoa pukiessasi muista vetää hihan päätä hieman ylös käsivarresta, jotta mekko pysyy päällä juuri kuten kuvissa. Huom! Suosittelemme valitsemaan koon lantionympäryksen mukaan! Ja koska kyseessä on melko pitkä mekko, voimme tehdä mekon sinulle sopivan pituiseksi, jos haluat. Kirjoita tätä varten mekon pituus tilauskommenttiin. Tarkin mitta on ottaa takaa, kauluksen keskeltä alaspäin! Materiaali: 95% polyesteri, 5% elastaani. Suosittelemme pesemään mekon villapesuohjelmalla, ei rumpukuivausta. Toimitusaika: 7-10 päivää. Suuri osa tuotevalikoimastamme on saatavilla heti, mutta osa valmistetaan tilauksesta. Jos on tärkeää, että saat tilauksesi tiettyyn päivämäärään mennessä, ilmoitathan siitä meille. Alennusjakson aikana toimitusaika on enintään 14 päivää. Koko XS S M L XL Lantion ympärysmitta (ihmisen mitta) 87-92 92-98 99-106 105-113 114-126 Tuotteen kokonaispituus (cm) 133 135 135 137 137</g:description>
-<g:link>https://nola.ee/fi/toode/sion-summer-roosa/</g:link>
-<g:image_link>https://nola.ee/wp-content/uploads/2026/03/DSC3378-2.jpg</g:image_link>
-<g:additional_image_link>https://nola.ee/wp-content/uploads/2026/03/DSC34044.jpg</g:additional_image_link>
-<g:additional_image_link>https://nola.ee/wp-content/uploads/2026/03/DSC3364.jpg</g:additional_image_link>
-<g:additional_image_link>https://nola.ee/wp-content/uploads/2026/03/DSC3416.jpg</g:additional_image_link>
-<g:additional_image_link>https://nola.ee/wp-content/uploads/2026/03/562979a6-9dd5-45d6-8daa-4961f79f2239.jpeg</g:additional_image_link>
-<g:availability>in stock</g:availability>
-<g:condition>new</g:condition>
-<g:price>189.00 EUR</g:price>
-<g:brand>Nola</g:brand>
-<g:product_type>LÕPUMÜÜK-2026</g:product_type>
-<g:item_group_id>SION-ROOSA-1_37985_fi</g:item_group_id>
 </item>
 <item>
 <g:id>SION-TUMELILLA_39720_fi</g:id>
@@ -1955,8 +1909,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>189.00 EUR</g:price>
+<g:sale_price>141.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>SION-TUMELILLA_39720_fi</g:item_group_id>
 </item>
 <item>
@@ -1971,8 +1926,9 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>135.00 EUR</g:price>
+<g:sale_price>87.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kimonod / Jakid &gt; Naised</g:product_type>
+<g:product_type>Kimonod / Jakid &gt; LÕPUMÜÜK-2026 &gt; Naised</g:product_type>
 <g:item_group_id>SONJ-KIM-MST_27483_fi</g:item_group_id>
 </item>
 <item>
@@ -1989,7 +1945,7 @@
 <g:condition>new</g:condition>
 <g:price>159.00 EUR</g:price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; Naised</g:product_type>
 <g:item_group_id>THEA-KLEIT-MUST_41303_fi</g:item_group_id>
 </item>
 <item>
@@ -2003,7 +1959,7 @@
 <g:condition>new</g:condition>
 <g:price>159.00 EUR</g:price>
 <g:brand>Nola</g:brand>
-<g:product_type>Kleidid &gt; Naised &gt; UUS</g:product_type>
+<g:product_type>Kleidid &gt; Naised</g:product_type>
 <g:item_group_id>THEA-KLEIT-PLOOMILILLA_41658_fi</g:item_group_id>
 </item>
 <item>
@@ -2047,7 +2003,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>75.00 EUR</g:price>
-<g:sale_price>56.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>TSARK-KAY-MST_26992_fi</g:item_group_id>
@@ -2085,7 +2040,7 @@
 <g:price>69.00 EUR</g:price>
 <g:sale_price>51.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
-<g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
+<g:product_type>LÕPUMÜÜK-2026 &gt; Naised &gt; SEASON SALE!</g:product_type>
 <g:item_group_id>YOK-VLG_3929_fi</g:item_group_id>
 </item>
 <item>
@@ -2100,7 +2055,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>79.00 EUR</g:price>
-<g:sale_price>59.25 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>YOKO-LIN_17046_fi</g:item_group_id>
@@ -2118,7 +2072,6 @@
 <g:availability>in stock</g:availability>
 <g:condition>new</g:condition>
 <g:price>69.00 EUR</g:price>
-<g:sale_price>51.75 EUR</g:sale_price>
 <g:brand>Nola</g:brand>
 <g:product_type>Naised &gt; T-särgid/Pluusid</g:product_type>
 <g:item_group_id>YOKO-MST_3935_fi</g:item_group_id>
